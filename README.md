@@ -82,9 +82,8 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RaeJanLeku&show_icons=true&theme=radical" alt="Mehmet's GitHub stats"/>
+  <img src="https://komarev.com/ghpvc/?username=M1593572648&style=flat-square&color=blue" alt=""/>
 </p>
-
 ---
 ### 📫 How to reach me
 
