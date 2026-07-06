@@ -86,7 +86,15 @@ Beyond QA engineering, I have a deep passion for **Game Development** (working w
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original-wordmark.svg" alt="Trello" width="50" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" alt="Jira" width="50" height="50"/>
 </p>
+---
+### 🤖 AI Tools and Technologies
 
+<p align="center" style="display: flex; justify-content: center; gap: 10px;">
+  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/Cursor-002B36?style=for-the-badge&logo=visualstudiocode&logoColor=cyan" alt="Cursor"/>
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/LLM_Integration-FF6F20?style=for-the-badge&logo=ai&logoColor=white" alt="LLM Integration"/>
+</p>
 ---
 ### 📈 GitHub Stats
 
