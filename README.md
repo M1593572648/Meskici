@@ -3,7 +3,16 @@
 </h1>
 
 
+## 🚀 About Me & Profession
 
+I am a professional **Software Test Automation Engineer and QA Specialist**. I specialize in building robust automation frameworks, ensuring software quality across web and mobile applications, and optimizing CI/CD testing pipelines. 
+
+Beyond QA engineering, I have a deep passion for **Game Development** (working with Unity and Unreal Engine) and developing **Quantitative Trading Models**. I thrive on solving complex technical challenges, writing clean code, and breaking software to make it unbreakable.
+
+### 🎯 What I Do
+*   **Test Automation:** Designing and implementing scalable E2E, API, and Mobile automation frameworks using Selenium, Gauge, Appium, and JUnit.
+*   **Software Engineering:** Developing tools, game mechanics, and backend logic using C#, Java, Python, and C++.
+*   **Agile & QA Management:** Managing test suites, bug tracking, and sprint lifecycles utilizing Jira and Trello.
 ---
 
 ### <p align="center">⚒️ Skills</p>
